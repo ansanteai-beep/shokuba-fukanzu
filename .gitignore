@@ -1,0 +1,18 @@
+# 生成物・作業ファイル
+out/
+test-out/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# ローカルの設定・秘密情報は絶対にコミットしない
+.env
+.env.*
+*.pem
+*.key
+# 書き出したプロジェクトや個人のフロア図（実際の職場のデータが入る可能性があるため）
+*.fukanzu.json
+my-floor*
+# フォントは別途取得（export/fonts/README.md）
+export/fonts/*.ttf
